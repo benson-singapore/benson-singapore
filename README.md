@@ -25,7 +25,7 @@ I have 10+ years of Java experience and work across the stack—from backend ser
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/benson-singapore/orbit-tauri-tools/master/app/src/assets/logo.png" width="32" height="32" alt="Orbit Reader icon" align="absmiddle" /> Orbit Reader</h3>
       <p>A local-first desktop reader for articles, comics, video, audio, and image collections, extended with plugins.</p>
-      <p><a href="https://orbit.benson.indevs.in/">Product site</a> · <a href="https://github.com/benson-singapore/orbit-tauri-tools/releases">Download</a> · <a href="https://github.com/benson-singapore/orbit-tauri-tools">Source</a></p>
+      <p><a href="https://orbit-plugins-resource.pages.dev">Product site</a> · <a href="https://github.com/benson-singapore/orbit-tauri-tools/releases">Download</a> · <a href="https://github.com/benson-singapore/orbit-tauri-tools">Source</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/benson-singapore/cineo-flutter/main/assets/branding/cineo_mark.png" width="32" height="32" alt="Cineo icon" align="absmiddle" /> Cineo</h3>
