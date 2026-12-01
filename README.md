@@ -23,14 +23,26 @@ I have 10+ years of Java experience and work across the stack—from backend ser
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/benson-singapore/cineo-flutter/main/assets/branding/cineo_mark.png" width="32" height="32" alt="Cineo icon" align="absmiddle" /> Cineo</h3>
+      <p>A personal media discovery and playback app that keeps your library and watch history on your device.</p>
+      <p><a href="https://cineo.benson.in.net/">Product site</a> · <a href="https://github.com/benson-singapore/cineo-flutter/releases">Download</a> · <a href="https://github.com/benson-singapore/cineo-flutter">Flutter</a> · <a href="https://github.com/benson-singapore/cineo-tv-os">Android TV</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/benson-singapore/orbit-tauri-tools/master/app/src/assets/logo.png" width="32" height="32" alt="Orbit Reader icon" align="absmiddle" /> Orbit Reader</h3>
       <p>A local-first desktop reader for articles, comics, video, audio, and image collections, extended with plugins.</p>
       <p><a href="https://orbit-plugins-resource.pages.dev">Product site</a> · <a href="https://github.com/benson-singapore/orbit-tauri-tools/releases">Download</a> · <a href="https://github.com/benson-singapore/orbit-tauri-tools">Source</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3><img src="https://raw.githubusercontent.com/benson-singapore/cineo-flutter/main/assets/branding/cineo_mark.png" width="32" height="32" alt="Cineo icon" align="absmiddle" /> Cineo</h3>
-      <p>A personal media discovery and playback app that keeps your library and watch history on your device.</p>
-      <p><a href="https://cineo.benson.in.net/">Product site</a> · <a href="https://github.com/benson-singapore/cineo-flutter/releases">Download</a> · <a href="https://github.com/benson-singapore/cineo-flutter">Flutter</a> · <a href="https://github.com/benson-singapore/cineo-tv-os">Android TV</a></p>
+      <h3><img src="https://raw.githubusercontent.com/benson-singapore/leetcode-note/master/public/logo.png" width="32" height="32" alt="LeetCode Notes icon" align="absmiddle" /> LeetCode Notes</h3>
+      <p>A local-first desktop study tool for coding notes, review plans, progress tracking, and AI-assisted explanations.</p>
+      <p><a href="https://github.com/benson-singapore/leetcode-note">Source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/benson-singapore/tomato-timer/main/TomatoTimer/Assets.xcassets/AppIcon.appiconset/AppIcon-256.png" width="32" height="32" alt="TomatoTimer icon" align="absmiddle" /> TomatoTimer · 番茄时钟</h3>
+      <p>A native macOS Pomodoro timer with a floating desktop tomato, menu bar and notch controls, and focus history stored on your Mac.</p>
+      <p><a href="https://github.com/benson-singapore/tomato-timer">Source</a> · <a href="https://github.com/benson-singapore/tomato-timer#界面截图">Screenshots</a></p>
     </td>
   </tr>
   <tr>
@@ -50,18 +62,6 @@ I have 10+ years of Java experience and work across the stack—from backend ser
       <h3><img src="https://raw.githubusercontent.com/benson-singapore/sg-air-monitor/master/public/icons/air-logo.svg" width="32" height="32" alt="SG Air icon" align="absmiddle" /> SG Air</h3>
       <p>A responsive Singapore PM2.5 dashboard using public data, interactive regional maps, and PWA support.</p>
       <p><a href="https://sg-air-monitor.pages.dev/">Live demo</a> · <a href="https://github.com/benson-singapore/sg-air-monitor">Source</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="https://raw.githubusercontent.com/benson-singapore/leetcode-note/master/public/logo.png" width="32" height="32" alt="LeetCode Notes icon" align="absmiddle" /> LeetCode Notes</h3>
-      <p>A local-first desktop study tool for coding notes, review plans, progress tracking, and AI-assisted explanations.</p>
-      <p><a href="https://github.com/benson-singapore/leetcode-note">Source</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><img src="https://raw.githubusercontent.com/benson-singapore/tomato-timer/main/TomatoTimer/Assets.xcassets/AppIcon.appiconset/AppIcon-256.png" width="32" height="32" alt="TomatoTimer icon" align="absmiddle" /> TomatoTimer · 番茄时钟</h3>
-      <p>A native macOS Pomodoro timer with a floating desktop tomato, menu bar and notch controls, and focus history stored on your Mac.</p>
-      <p><a href="https://github.com/benson-singapore/tomato-timer">Source</a> · <a href="https://github.com/benson-singapore/tomato-timer#界面截图">Screenshots</a></p>
     </td>
     <td width="50%" valign="top"></td>
   </tr>
