@@ -63,7 +63,11 @@ I have 10+ years of Java experience and work across the stack—from backend ser
       <p>A responsive Singapore PM2.5 dashboard using public data, interactive regional maps, and PWA support.</p>
       <p><a href="https://sg-air-monitor.pages.dev/">Live demo</a> · <a href="https://github.com/benson-singapore/sg-air-monitor">Source</a></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/benson-singapore/authenticator-4-desktop/main/src-tauri/icons/128x128@2x.png" width="32" height="32" alt="Google Auth Manager icon" align="absmiddle" /> Google Auth Manager</h3>
+      <p>A local-first desktop TOTP authenticator with account groups, QR import, backups, and a master-password lock.</p>
+      <p><a href="https://github.com/benson-singapore/authenticator-4-desktop/releases/latest">Download</a> · <a href="https://github.com/benson-singapore/authenticator-4-desktop">Source</a> · <a href="https://github.com/benson-singapore/authenticator-4-desktop#界面预览">Screenshots</a></p>
+    </td>
   </tr>
 </table>
 
@@ -72,13 +76,13 @@ I have 10+ years of Java experience and work across the stack—from backend ser
 These include backend foundations, developer utilities, learning notes, and experiments. The [full repository list](https://github.com/benson-singapore?tab=repositories) stays up to date on GitHub.
 
 <details>
-  <summary>Browse 31 more public repositories</summary>
+  <summary>Browse 30 more public repositories</summary>
 
   **AI and automation**  
   [KiroaaS](https://github.com/benson-singapore/KiroaaS) · [kiro-gateway](https://github.com/benson-singapore/kiro-gateway) · [tg-media-bot](https://github.com/benson-singapore/tg-media-bot) · [tg-text-2-tgraph-skills](https://github.com/benson-singapore/tg-text-2-tgraph-skills)
 
   **Developer utilities**  
-  [authenticator-4-desktop](https://github.com/benson-singapore/authenticator-4-desktop) · [commtools4j](https://github.com/benson-singapore/commtools4j) · [deploy-toolkit](https://github.com/benson-singapore/deploy-toolkit) · [exportExcel](https://github.com/benson-singapore/exportExcel) · [ios-webclip-install-app-tools](https://github.com/benson-singapore/ios-webclip-install-app-tools) · [notion-server](https://github.com/benson-singapore/notion-server) · [swagger-collector](https://github.com/benson-singapore/swagger-collector)
+  [commtools4j](https://github.com/benson-singapore/commtools4j) · [deploy-toolkit](https://github.com/benson-singapore/deploy-toolkit) · [exportExcel](https://github.com/benson-singapore/exportExcel) · [ios-webclip-install-app-tools](https://github.com/benson-singapore/ios-webclip-install-app-tools) · [notion-server](https://github.com/benson-singapore/notion-server) · [swagger-collector](https://github.com/benson-singapore/swagger-collector)
 
   **Backend and project foundations**  
   [basic_api](https://github.com/benson-singapore/basic_api) · [basic_common](https://github.com/benson-singapore/basic_common) · [benson-base-project](https://github.com/benson-singapore/benson-base-project) · [ice](https://github.com/benson-singapore/ice) · [regan_api_doc](https://github.com/benson-singapore/regan_api_doc) · [regan_api_jfinal](https://github.com/benson-singapore/regan_api_jfinal) · [regan_api_springboot](https://github.com/benson-singapore/regan_api_springboot)
