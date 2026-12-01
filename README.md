@@ -37,7 +37,7 @@ I have 10+ years of Java experience and work across the stack—from backend ser
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/benson-singapore/leetcode-note/master/public/logo.png" width="32" height="32" alt="LeetCode Notes icon" align="absmiddle" /> LeetCode Notes</h3>
       <p>A local-first desktop study tool for coding notes, review plans, progress tracking, and AI-assisted explanations.</p>
-      <p><a href="https://github.com/benson-singapore/leetcode-note">Source</a></p>
+      <p><a href="https://leetcode-note.benson.in.net/">Product site</a> · <a href="https://github.com/benson-singapore/leetcode-note/releases/latest">Download</a> · <a href="https://github.com/benson-singapore/leetcode-note">Source</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/benson-singapore/tomato-timer/main/TomatoTimer/Assets.xcassets/AppIcon.appiconset/AppIcon-256.png" width="32" height="32" alt="TomatoTimer icon" align="absmiddle" /> TomatoTimer · 番茄时钟</h3>
