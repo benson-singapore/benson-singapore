@@ -42,7 +42,7 @@ I have 10+ years of Java experience and work across the stack—from backend ser
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/benson-singapore/tomato-timer/main/TomatoTimer/Assets.xcassets/AppIcon.appiconset/AppIcon-256.png" width="32" height="32" alt="TomatoTimer icon" align="absmiddle" /> TomatoTimer · 番茄时钟</h3>
       <p>A native macOS Pomodoro timer with a floating desktop tomato, menu bar and notch controls, and focus history stored on your Mac.</p>
-      <p><a href="https://github.com/benson-singapore/tomato-timer">Source</a> · <a href="https://github.com/benson-singapore/tomato-timer#界面截图">Screenshots</a></p>
+      <p><a href="https://github.com/benson-singapore/tomato-timer/releases/latest">Download</a> · <a href="https://github.com/benson-singapore/tomato-timer">Source</a> · <a href="https://github.com/benson-singapore/tomato-timer#界面截图">Screenshots</a></p>
     </td>
   </tr>
   <tr>
