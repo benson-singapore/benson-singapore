@@ -71,6 +71,18 @@ I have 10+ years of Java experience and work across the stack—from backend ser
   </tr>
 </table>
 
+## Contribution activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benson-singapore/benson-singapore/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/benson-singapore/benson-singapore/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/benson-singapore/benson-singapore/output/github-contribution-grid-snake.svg" alt="Benson's GitHub contribution graph animated as a snake" />
+  </picture>
+</p>
+
+<p align="center"><sub>One square, one small step at a time.</sub></p>
+
 ## More public repositories
 
 These include backend foundations, developer utilities, learning notes, and experiments. The [full repository list](https://github.com/benson-singapore?tab=repositories) stays up to date on GitHub.
