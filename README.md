@@ -22,6 +22,13 @@ I have 10+ years of Java experience and work across the stack—from backend ser
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3><img src="https://raw.githubusercontent.com/benson-singapore/noomi-agent-macos/main/docs/images/logo.png" width="32" height="32" alt="Noomi icon" align="absmiddle" /> Noomi · 住在 Mac 桌面的 AI 小伙伴</h3>
+      <p>A native macOS AI companion built with SwiftUI and AppKit. Paste a screenshot to ask a question, hear the answer read aloud, or track a Pomodoro session around the notch.</p>
+      <p><a href="https://noomi.benson.in.net/">Product site</a> · <a href="https://noomi.benson.in.net/#play">Interactive demo</a> · <a href="https://github.com/benson-singapore/noomi-agent-macos/releases/latest">Download</a> · <a href="https://github.com/benson-singapore/noomi-agent-macos">Source</a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><img src="https://raw.githubusercontent.com/benson-singapore/cineo-flutter/main/assets/branding/cineo_mark.png" width="32" height="32" alt="Cineo icon" align="absmiddle" /> Cineo</h3>
       <p>A personal media discovery and playback app that keeps your library and watch history on your device.</p>
